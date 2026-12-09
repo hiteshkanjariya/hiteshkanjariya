@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Hitesh Kanjariya - Full Stack Developer" />
+  <img src="profile-banner.png" width="100%" alt="Hitesh Kanjariya - Full Stack Developer" />
 </div>
 # Hi, I'm Hitesh Kanjariya 👋
 
