@@ -95,20 +95,10 @@ Building clean, scalable, and user-friendly web applications.
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=hiteshkanjariya&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="Hitesh's GitHub stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiteshkanjariya&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most used languages"
-  />
-</div>
+<!-- <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hiteshkanjariya&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiteshkanjariya&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</div> -->
 
 ---
 
